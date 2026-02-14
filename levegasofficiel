@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LAS VEGAS OFFICIEL - L'Univers Forain Chic</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #1a0000, #330000);
+    color: white;
+}
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background: radial-gradient(circle, #ff0033, #660000);
+}
+header h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+header p {
+    font-size: 20px;
+    opacity: 0.9;
+}
+section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+.card {
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.3);
+}
+.card h2 {
+    color: #ff0033;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    font-size: 14px;
+}
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background: #ff0033;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>LAS VEGAS OFFICIEL</h1>
+    <p>Quand l'ambiance foraine rencontre le chic des casinos</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>Qui suis‑je ?</h2>
+        <p>Derrière LAS VEGAS OFFICIEL se cache un passionné du monde forain, entrepreneur dans l'âme et créateur d'ambiance. Toujours avec ses Ray‑Ban Aviator, son style noir et or et son sourire prêt à faire rire, il transforme chaque fête foraine en véritable spectacle.</p>
+        <p>Entre professionnalisme et humour, il fait tourner sa boutique de machines à sous avec sérieux tout en gardant l'énergie festive qui fait vibrer les visiteurs.</p>
+    </div>
+
+    <div class="card">
+        <h2>Le TikTok qui fait tourner les jackpots</h2>
+        <p>Sur TikTok, LAS VEGAS OFFICIEL partage les coulisses de la fête foraine, les gains incroyables, les moments drôles avec les clients et l'ambiance lumineuse des machines à sous. Lives humoristiques, réactions des gagnants, défis et surprises… chaque vidéo est un petit feu d'artifice.</p>
+        <p>La communauté adore l'ambiance chic, rouge et néon, qui mélange glamour et fun comme dans un mini Las Vegas itinérant.</p>
+    </div>
+
+    <div class="card">
+        <h2>Une personnalité qui marque</h2>
+        <p>Charmeur, proche de ses amis et toujours prêt à faire rire, il sait créer une atmosphère unique. Son secret ? Authenticité, bonne humeur et respect du métier forain. Sur scène comme en live TikTok, il donne le meilleur pour que chaque moment soit mémorable.</p>
+    </div>
+
+    <div class="card">
+        <h2>Rejoins l'aventure</h2>
+        <p>Envie de voir les jackpots tomber, de vivre l'ambiance fête foraine version VIP et de rire avec une communauté passionnée ? Suis LAS VEGAS OFFICIEL sur TikTok et entre dans l'univers rouge et pailleté.</p>
+        <a class="button" href="#">Voir le TikTok</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 LAS VEGAS OFFICIEL - Tous droits réservés
+</footer>
+
+</body>
+</html>
